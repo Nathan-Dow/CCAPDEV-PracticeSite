@@ -1,0 +1,40 @@
+body{
+    background-color:rgb(254, 254, 220);
+}
+
+.titlePlate{
+    background-color:rgb(255, 239, 116);
+    padding:20px;
+}
+
+.titlePlate h1{
+    color:rgb(0, 0, 0);
+}
+
+a:link, a:visited, a:hover, a:active {
+            text-decoration: none;
+}
+
+
+.scrollMenu{
+    overflow:auto;
+    white-space:nowrap;
+}
+
+.data{
+    max-width: 200 px;
+    
+    margin-top: 40px;
+    border-radius: 10px;
+    display: inline-block;
+
+    background-color: rgb(255, 239, 116);
+    color: black;
+    text-align: center;
+    padding: 200px 20px;
+    text-decoration: none;
+} 
+
+img{
+    max-width:200px;
+}
